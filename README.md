@@ -13,7 +13,7 @@ Built as part of a 12-month cybersecurity engineering roadmap — [@darksh71](ht
 - Service banner grabbing with protocol-aware probes
 - Passive OS fingerprinting (TTL + open ports + banner analysis)
 - Optional nmap integration for deeper service detection
-- Raw packet crafting — SYN/FIN scans via scapy (requires Npcap + admin)
+- Raw packet crafting — SYN/FIN scans via scapy (requires Npcap)
 - JSON output for every scan
 
 ---
